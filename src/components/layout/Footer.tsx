@@ -1,4 +1,5 @@
-import { Construction, Facebook, Twitter, Linkedin, Instagram, MapPin, Phone, Mail, ChevronRight } from 'lucide-react';
+import { Construction, MapPin, Phone, Mail, ChevronRight, Clock } from 'lucide-react';
+import {FaFacebook, FaTwitter, FaLinkedin, FaInstagram} from 'react-icons/fa';
 import { navLinks, socialLinks } from '../../constants/navigation';
 import { contactInfo } from '../../data/company';
 import type { Page } from '../../types';
@@ -8,13 +9,14 @@ interface FooterProps {
 }
 
 const iconMap: Record<string, any> = {
-  Facebook: Facebook,
-  Twitter: Twitter,
-  Linkedin: Linkedin,
-  Instagram: Instagram,
+  Facebook: FaFacebook,
+  Twitter: FaTwitter,
+  Linkedin: FaLinkedin,
+  Instagram: FaInstagram,
   MapPin: MapPin,
   Phone: Phone,
   Mail: Mail,
+  Clock: Clock,
 };
 
 export const Footer = ({ setPage }: FooterProps) => {
